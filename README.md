@@ -76,12 +76,6 @@ Contributions, suggestions, and feature requests are welcome!
 
 ---
 
-## 📜 License
-
-This project is open-source and available under the **MIT License**.
-
----
-
 ## 🙌 Acknowledgements
 
 * Inspired by *Kaun Banega Crorepati (KBC)*
