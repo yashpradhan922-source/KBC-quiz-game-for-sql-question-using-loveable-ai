@@ -24,6 +24,7 @@ This project demonstrates how **AI-powered no/low-code tools like Lovable AI** c
 * 🎵 Immersive game-like experience
 * 🌐 Fully browser-based (no setup required)
 * ⚡ Built and deployed using Lovable AI
+* 🔗 Add your Coustom url of your favorite topic 
 
 ---
 
